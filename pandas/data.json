@@ -1,0 +1,40 @@
+{
+  "students": [
+    {"name": "Rishav", "age": 19, "grade": "A"},
+    {"name": "Shubham", "age": 13, "grade": "B"},
+    {"name": "Sita", "age": 15, "grade": "A"},
+    {"name": "Ram", "age": 18, "grade": "C"},
+    {"name": "Sandy", "age": 17, "grade": "B"}
+  ],
+
+  "products": [
+    {"id": 101, "product": "Laptop", "price": 75000, "stock": 8},
+    {"id": 102, "product": "Keyboard", "price": 1200, "stock": 40},
+    {"id": 103, "product": "Mouse", "price": 600, "stock": 60},
+    {"id": 104, "product": "Monitor", "price": 15000, "stock": 15},
+    {"id": 105, "product": "Headphones", "price": 3500, "stock": 25}
+  ],
+
+  "cities": [
+    {"city": "Kathmandu", "country": "Nepal", "population": 1500000},
+    {"city": "Delhi", "country": "India", "population": 32000000},
+    {"city": "Tokyo", "country": "Japan", "population": 13900000},
+    {"city": "London", "country": "UK", "population": 9000000},
+    {"city": "Sydney", "country": "Australia", "population": 5300000}
+  ],
+
+  "restaurant": [
+    {"name": "Burger House", "items": {"Burger": 250, "Fries": 100, "Coke": 80}},
+    {"name": "Pizza World", "items": {"Pizza": 600, "Pasta": 400}},
+    {"name": "Chowmein Hub", "items": {"Chowmein": 150, "Momo": 120}},
+    {"name": "Sandwich Stop", "items": {"Sandwich": 200, "Coffee": 120}}
+  ],
+
+  "employees": [
+    {"id": 1, "name": "Rishav", "department": "IT", "salary": 50000},
+    {"id": 2, "name": "Subham", "department": "Sales", "salary": 35000},
+    {"id": 3, "name": "Anjali", "department": "HR", "salary": 40000},
+    {"id": 4, "name": "Sita", "department": "IT", "salary": 55000},
+    {"id": 5, "name": "Ravi", "department": "Marketing", "salary": 30000}
+  ]
+}
